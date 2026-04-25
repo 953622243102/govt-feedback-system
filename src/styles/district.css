@@ -1,0 +1,76 @@
+.district-bg {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f0f4ff 0%, #faf5ff 100%);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.district-container {
+  padding: 40px 20px;
+}
+
+.district-container {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.district-welcome {
+  color: #6C63FF;
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.district-title {
+  font-size: 32px;
+  font-weight: 800;
+  color: #1e1b4b;
+  margin-bottom: 8px;
+}
+
+.district-sub {
+  color: #64748b;
+  font-size: 15px;
+  margin-bottom: 40px;
+}
+
+.district-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.district-card {
+  border: none;
+  border-radius: 20px;
+  padding: 32px 20px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  color: #fff;
+  transition: transform 0.2s, box-shadow 0.2s;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+
+.district-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.2);
+}
+
+.district-icon { font-size: 32px; }
+
+.district-name {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.district-count {
+  font-size: 12px;
+  opacity: 0.85;
+  background: rgba(255,255,255,0.2);
+  padding: 3px 10px;
+  border-radius: 20px;
+}

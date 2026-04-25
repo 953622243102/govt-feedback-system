@@ -1,0 +1,83 @@
+.city-bg {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #e0f2fe 0%, #f0fdf4 100%);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.city-container {
+  width: 100%;
+  max-width: 520px;
+  padding: 32px 20px;
+  margin: 0 auto;
+}
+
+.city-back {
+  background: none;
+  border: 1px solid #94a3b8;
+  color: #475569;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-bottom: 28px;
+  transition: background 0.2s;
+}
+
+.city-back:hover { background: #f1f5f9; }
+
+.city-title {
+  font-size: 28px;
+  font-weight: 800;
+  color: #0f172a;
+  margin-bottom: 6px;
+}
+
+.city-sub {
+  color: #64748b;
+  font-size: 15px;
+  margin-bottom: 28px;
+}
+
+.city-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateX(-20px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+.city-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 18px 20px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  color: #1e293b;
+  transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
+  animation: slideIn 0.3s ease both;
+  text-align: left;
+}
+
+.city-item:hover {
+  background: linear-gradient(135deg, #6C63FF, #a855f7);
+  color: #fff;
+  border-color: transparent;
+  transform: translateX(6px);
+  box-shadow: 0 8px 20px rgba(108, 99, 255, 0.3);
+}
+
+.city-bullet { font-size: 20px; }
+
+.city-arrow {
+  margin-left: auto;
+  font-size: 22px;
+  opacity: 0.5;
+}
